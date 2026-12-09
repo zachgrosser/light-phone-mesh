@@ -27,4 +27,4 @@ Light builds tools from a public GitHub repo and reviews them before they go in 
 
 ## Listing text
 
-> Mesh: off-grid messaging with a Meshtastic radio. Channel and direct messages, nodes, trace route and basic radio settings. Connects to your own radio over Wi-Fi. No ads or tracking. Not affiliated with or endorsed by Meshtastic LLC.
+> Mesh is an app for connecting your Light Phone to LoRa devices. A LoRa device to pair is required. Mesh is currently built for Meshtastic; MeshCore may be supported as well in the future (looking for testers). No ads or tracking. Not affiliated with or endorsed by Meshtastic.
