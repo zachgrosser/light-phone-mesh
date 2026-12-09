@@ -37,6 +37,11 @@ android {
         }
     }
 
+    buildFeatures {
+        // Mesh reads its version from BuildConfig (set by Light's plugin from lighttool.toml).
+        buildConfig = true
+    }
+
     defaultConfig {
         minSdk = rootProject.ext["minSdk"] as Int
         targetSdk = rootProject.ext["targetSdk"] as Int
@@ -77,6 +82,8 @@ kotlin {
 
 dependencies {
     implementation(project(":sdk:client"))
+    // For the channel-sharing QR code.
+    implementation(libs.zxing.core)
     testImplementation(libs.kotlin.test)
     ksp(libs.androidx.room.compiler)
 }

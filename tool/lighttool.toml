@@ -1,10 +1,14 @@
 [tool]
-id = "com.example.mytool"
-label = "Light SDK Tool"
+id = "com.zachgrosser.mesh"
+label = "Mesh"
 versionCode = 1
-versionName = "1.0.0"
-permissions = ["android.permission.INTERNET"]
+versionName = "0.1.0"
+# INTERNET: talk to the radio over Wi-Fi. POST_NOTIFICATIONS: optional new-message notifications.
+permissions = ["android.permission.INTERNET", "android.permission.POST_NOTIFICATIONS"]
 capabilities = []
-# for the LightOS emulator, use the line below and build with -DlightSdk.allowAltServerPackage=true
+# No orientation lock: on the Light Phone III's near-square screen, Android shrinks
+# portrait-locked apps into a narrower box instead of using the full width.
+# LightOS on a real Light Phone III. For the LightOS emulator, use the line below instead
+# and build with -DlightSdk.allowAltServerPackage=true
 # serverPackage = "com.thelightphone.sdk.emulator"
 serverPackage = "com.lightos"
