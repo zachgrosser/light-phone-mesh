@@ -14,7 +14,7 @@ Mesh is not affiliated with or endorsed by Meshtastic LLC. Meshtastic® is a reg
 
 ## Setting it up
 
-Light Phone tools can't use Bluetooth or USB, so Mesh talks to the radio over Wi‑Fi using Meshtastic's network API (TCP port 4403).
+Light Phone tools can't use Bluetooth or USB, so Mesh talks to the radio over Wi‑Fi using Meshtastic's network API (TCP port 4403). This is Mesh's biggest limitation and needs Light's SDK to change; it's tracked in [#2](https://github.com/zachgrosser/light-phone-mesh/issues/2).
 
 1. In the Meshtastic app on another phone or computer, turn on the radio's Wi‑Fi (Settings → Network) with your network's name and password. On ESP32 radios this turns Bluetooth off.
 2. Find the radio's address. It's on the radio's screen if it has one, or in your router's list of devices.
@@ -30,7 +30,7 @@ Mesh covers the everyday parts. Some things are left out because Light Phone too
 
 | Not in Mesh | Why |
 |---|---|
-| Bluetooth and USB connections | Not available to Light Phone tools. Wi‑Fi only. |
+| Bluetooth and USB connections | Not available to Light Phone tools. Wi‑Fi only ([#2](https://github.com/zachgrosser/light-phone-mesh/issues/2)). |
 | Staying connected in the background | Tools can't run background services, so Mesh is connected while LightOS keeps it running. Messages that arrive while it's closed may be missed. |
 | Map | No maps in the SDK. Positions and distances are shown as text. |
 | Sharing the phone's location | Tools can't use Android's location service. |

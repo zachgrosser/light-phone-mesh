@@ -2,7 +2,8 @@
 
 Mesh is a Light Phone tool for [Meshtastic](https://meshtastic.org) radios. Read and send messages on your mesh's channels, message people directly, see who's around, trace routes, and change your radio's basic settings, all from your Light Phone.
 
-Light Phones can't use Bluetooth or USB, so Mesh connects to the radio over Wi‑Fi. That means a radio with Wi‑Fi (most ESP32 boards, like Heltec V3 or T-Beam) on the same network as the phone.
+> [!WARNING]
+> **Wi‑Fi only, for now.** Light Phone tools can't use Bluetooth or USB, so Mesh connects to the radio over Wi‑Fi. That means a radio with Wi‑Fi (most ESP32 boards, like Heltec V3 or T-Beam) on the same network as the phone. Radios without Wi‑Fi, like the RAK4631, T‑Echo and T1000‑E, can't connect. This is the biggest open problem; see [#2](https://github.com/zachgrosser/light-phone-mesh/issues/2).
 
 Mesh only talks to your radio. No ads, no tracking, nothing sent to the internet.
 
